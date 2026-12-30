@@ -1,0 +1,8 @@
+/* utilitarios.css — camada utilitários: classes de uma regra só, que vencem as outras camadas */
+@layer utilitarios {
+
+  .sem-lista {
+    list-style: none;
+    padding: 0;
+  }
+}

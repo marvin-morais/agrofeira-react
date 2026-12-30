@@ -1,0 +1,61 @@
+/* tokens.css — AgroFeira */
+
+@layer base {
+
+:root {
+  color-scheme: light;
+
+  /* Cores — tema claro (contraste medido: AA = 4,5 | AAA = 7) */
+  --cor-fundo: #EEF3F8;
+  --cor-superficie: #FFFFFF;
+  --cor-texto: #1F2933; /* 13,22:1 sobre o fundo (AAA); 14,76:1 sobre a superfície (AAA) */
+  --cor-texto-suave: #52606D; /* 5,78:1 sobre o fundo (AA); 6,46:1 sobre a superfície (AA) */
+  --cor-marca: #8A3B12; /* 6,93:1 sobre o fundo (AA); 7,73:1 sobre a superfície (AAA) */
+  --cor-sobre-marca: #FFFFFF; /* 7,73:1 sobre a marca (AAA) */
+  --cor-borda: #C5CED8;
+  --cor-foco: #1D4ED8; /* 6,00:1 sobre o fundo */
+  --cor-marca-forte: #6B2D0E; /* 10,46:1 com a cor sobre a marca (AAA) */
+  --cor-erro: #B3261E; /* 5,86:1 sobre o fundo (AA); 6,54:1 sobre a superfície (AA) */
+  --cor-aviso: #7A4A00; /* 6,70:1 sobre o fundo (AA); 7,48:1 sobre a superfície (AAA) */
+  --cor-sucesso: #1E7B4A; /* 4,72:1 sobre o fundo (AA); 5,27:1 sobre a superfície (AA) */
+
+  /* Letras */
+  --fonte-texto: system-ui, sans-serif;
+  --fonte-titulo: "Merriweather", serif;
+
+  /* Escala modular: multiplicador = 1,25 */
+  --tamanho-texto: 1rem;
+  --tamanho-h3: 1.25rem;
+  --tamanho-h2: 1.563rem;
+  --tamanho-h1: 1.953rem;
+
+  /* Espaços */
+  --espaco-1: 0.25rem;
+  --espaco-2: 0.5rem;
+  --espaco-3: 1rem;
+  --espaco-4: 2rem;
+
+  /* Forma */
+  --raio: 8px;
+  --sombra: 0 2px 6px rgb(0 0 0 / 0.2);
+}
+
+/* Tema escuro: o React põe data-tema="escuro" na casca; só trocam as cores */
+[data-tema="escuro"] {
+  color-scheme: dark;
+
+  --cor-fundo: #16110E;
+  --cor-superficie: #241C17;
+  --cor-texto: #F2EDE9; /* 16,12:1 sobre o fundo (AAA); 14,41:1 sobre a superfície (AAA) */
+  --cor-texto-suave: #C4B8AF; /* 9,66:1 sobre o fundo (AAA); 8,63:1 sobre a superfície (AAA) */
+  --cor-marca: #F0966A; /* 8,28:1 sobre o fundo (AAA); 7,40:1 sobre a superfície (AAA) */
+  --cor-sobre-marca: #1E1007; /* 8,19:1 sobre a marca (AAA) */
+  --cor-borda: #4D4038;
+  --cor-foco: #8AB8FF; /* 9,26:1 sobre o fundo */
+  --cor-marca-forte: #F8B896; /* 10,85:1 com a cor sobre a marca (AAA) */
+  --cor-erro: #FF9C94; /* 9,31:1 sobre o fundo (AAA); 8,32:1 sobre a superfície (AAA) */
+  --cor-aviso: #FFC074; /* 11,64:1 sobre o fundo (AAA); 10,41:1 sobre a superfície (AAA) */
+  --cor-sucesso: #6FD79E; /* 10,61:1 sobre o fundo (AAA); 9,49:1 sobre a superfície (AAA) */
+}
+
+}

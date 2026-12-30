@@ -1,0 +1,98 @@
+/* base.css — camada base: os elementos, os formulários e o anel de foco */
+@layer base {
+
+  body {
+    font-family: var(--fonte-texto);
+    font-size: var(--tamanho-texto);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--fonte-titulo);
+    line-height: 1.2;
+  }
+
+  h1 {
+    font-size: var(--tamanho-h1);
+    margin-bottom: var(--espaco-3);
+  }
+
+  h2 {
+    font-size: var(--tamanho-h2);
+    margin-top: var(--espaco-4);
+    margin-bottom: var(--espaco-2);
+  }
+
+  p {
+    margin-bottom: var(--espaco-3);
+    max-width: 70ch;
+  }
+
+  a {
+    color: var(--cor-marca);
+  }
+
+  a:hover {
+    color: var(--cor-marca-forte);
+  }
+
+  ul {
+    padding-left: var(--espaco-4);
+  }
+
+  /* Anel de foco do teclado, para todos os elementos */
+  :focus-visible {
+    outline: 3px solid var(--cor-foco);
+    outline-offset: 3px;
+  }
+
+  /* Botões */
+  button {
+    padding: 0.5em 1em;
+    border: none;
+    border-radius: var(--raio);
+    background: var(--cor-marca);
+    color: var(--cor-sobre-marca);
+    cursor: pointer;
+  }
+
+  button:hover:not(:disabled) {
+    background: var(--cor-marca-forte);
+  }
+
+  button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  /* Campos de formulário */
+  input[type="text"],
+  input[type="search"],
+  input[type="tel"],
+  input[type="number"],
+  select {
+    padding: 0.5em;
+    border: 1px solid var(--cor-texto-suave);
+    border-radius: var(--raio);
+    background: var(--cor-superficie);
+    color: var(--cor-texto);
+  }
+
+  input:user-invalid {
+    border-color: var(--cor-erro);
+  }
+
+  fieldset {
+    margin-bottom: var(--espaco-3);
+    padding: var(--espaco-3);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio);
+  }
+
+  legend {
+    padding: 0 var(--espaco-2);
+    font-weight: bold;
+    color: var(--cor-marca);
+  }
+}
