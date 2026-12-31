@@ -115,7 +115,7 @@ export default function Carrinho() {
   }
 
   return (
-    <section>
+    <section className="pagina-carrinho">
       <h1>Carrinho</h1>
 
       {carrinho.length === 0 && (
@@ -189,7 +189,7 @@ export default function Carrinho() {
       )}
       {carrinho.length > 0 && (
         <p>
-          <button type="button" onClick={() => dispatch({ tipo: "esvaziar" })}>
+          <button type="button" className="botao-secundario" onClick={() => dispatch({ tipo: "esvaziar" })}>
             Esvaziar o carrinho
           </button>
         </p>

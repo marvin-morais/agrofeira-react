@@ -6,56 +6,72 @@
   color-scheme: light;
 
   /* Cores — tema claro (contraste medido: AA = 4,5 | AAA = 7) */
-  --cor-fundo: #EEF3F8;
+  --cor-fundo: #F4F6EF;
   --cor-superficie: #FFFFFF;
-  --cor-texto: #1F2933; /* 13,22:1 sobre o fundo (AAA); 14,76:1 sobre a superfície (AAA) */
-  --cor-texto-suave: #52606D; /* 5,78:1 sobre o fundo (AA); 6,46:1 sobre a superfície (AA) */
-  --cor-marca: #8A3B12; /* 6,93:1 sobre o fundo (AA); 7,73:1 sobre a superfície (AAA) */
-  --cor-sobre-marca: #FFFFFF; /* 7,73:1 sobre a marca (AAA) */
-  --cor-borda: #C5CED8;
-  --cor-foco: #1D4ED8; /* 6,00:1 sobre o fundo */
+  --cor-texto: #1B2A20; /* 13,78:1 sobre o fundo (AAA); 15,01:1 sobre a superfície (AAA) */
+  --cor-texto-suave: #4C5A50; /* 6,67:1 sobre o fundo (AA); 7,27:1 sobre a superfície (AAA) */
+  --cor-marca: #8A3B12; /* 7,09:1 sobre o fundo (AAA); 7,73:1 sobre a superfície (AAA) */
+  --cor-sobre-marca: #FFFFFF; /* 7,73:1 sobre --cor-marca (AAA) */
+  --cor-borda: #D5DDCD;
+  --cor-foco: #1D4ED8; /* 6,15:1 sobre o fundo */
   --cor-marca-forte: #6B2D0E; /* 10,46:1 com a cor sobre a marca (AAA) */
-  --cor-erro: #B3261E; /* 5,86:1 sobre o fundo (AA); 6,54:1 sobre a superfície (AA) */
-  --cor-aviso: #7A4A00; /* 6,70:1 sobre o fundo (AA); 7,48:1 sobre a superfície (AAA) */
-  --cor-sucesso: #1E7B4A; /* 4,72:1 sobre o fundo (AA); 5,27:1 sobre a superfície (AA) */
+  --cor-erro: #B3261E; /* 5,99:1 sobre o fundo (AA); 6,53:1 sobre a superfície (AA) */
+  --cor-aviso: #7A4A00; /* 6,86:1 sobre o fundo (AA); 7,48:1 sobre a superfície (AAA) */
+  --cor-sucesso: #1C6E42; /* 5,73:1 sobre o fundo (AA); 6,25:1 sobre a superfície (AA) */
+  --cor-realce: #E7EEDF;          /* fundo de destaque suave */
+  --cor-mata: #15402C;            /* verde do cabeçalho, do destaque e do rodapé */
+  --cor-sobre-mata: #F6F9F0; /* 10,94:1 sobre --cor-mata (AAA) */
+  --cor-destaque: #F2C14E;        /* amarelo da farinha */
+  --cor-sobre-destaque: #2A1D00; /* 9,82:1 sobre --cor-destaque (AAA) */
 
   /* Letras */
-  --fonte-texto: system-ui, sans-serif;
+  --fonte-texto: "Figtree", system-ui, sans-serif;
   --fonte-titulo: "Merriweather", serif;
 
   /* Escala modular: multiplicador = 1,25 */
   --tamanho-texto: 1rem;
   --tamanho-h3: 1.25rem;
   --tamanho-h2: 1.563rem;
-  --tamanho-h1: 1.953rem;
+  --tamanho-h1: 2.441rem;
+  --tamanho-hero: clamp(2.1rem, 1.2rem + 4vw, 3.815rem);
 
   /* Espaços */
   --espaco-1: 0.25rem;
   --espaco-2: 0.5rem;
   --espaco-3: 1rem;
   --espaco-4: 2rem;
+  --espaco-5: 3.5rem;
 
   /* Forma */
-  --raio: 8px;
-  --sombra: 0 2px 6px rgb(0 0 0 / 0.2);
+  --raio: 10px;
+  --raio-grande: 22px;
+  --sombra: 0 1px 2px rgb(21 64 44 / 0.08), 0 6px 18px rgb(21 64 44 / 0.08);
+  --sombra-alta: 0 14px 34px rgb(21 64 44 / 0.18);
 }
 
 /* Tema escuro: o React põe data-tema="escuro" na casca; só trocam as cores */
 [data-tema="escuro"] {
   color-scheme: dark;
 
-  --cor-fundo: #16110E;
-  --cor-superficie: #241C17;
-  --cor-texto: #F2EDE9; /* 16,12:1 sobre o fundo (AAA); 14,41:1 sobre a superfície (AAA) */
-  --cor-texto-suave: #C4B8AF; /* 9,66:1 sobre o fundo (AAA); 8,63:1 sobre a superfície (AAA) */
-  --cor-marca: #F0966A; /* 8,28:1 sobre o fundo (AAA); 7,40:1 sobre a superfície (AAA) */
-  --cor-sobre-marca: #1E1007; /* 8,19:1 sobre a marca (AAA) */
-  --cor-borda: #4D4038;
-  --cor-foco: #8AB8FF; /* 9,26:1 sobre o fundo */
+  --cor-fundo: #0F1611;
+  --cor-superficie: #18231C;
+  --cor-texto: #ECF2E9; /* 16,13:1 sobre o fundo (AAA); 14,23:1 sobre a superfície (AAA) */
+  --cor-texto-suave: #B3C2B5; /* 9,88:1 sobre o fundo (AAA); 8,71:1 sobre a superfície (AAA) */
+  --cor-marca: #F0966A; /* 8,11:1 sobre o fundo (AAA); 7,15:1 sobre a superfície (AAA) */
+  --cor-sobre-marca: #1E1007; /* 8,19:1 sobre --cor-marca (AAA) */
+  --cor-borda: #304236;
+  --cor-foco: #8AB8FF; /* 9,08:1 sobre o fundo */
   --cor-marca-forte: #F8B896; /* 10,85:1 com a cor sobre a marca (AAA) */
-  --cor-erro: #FF9C94; /* 9,31:1 sobre o fundo (AAA); 8,32:1 sobre a superfície (AAA) */
-  --cor-aviso: #FFC074; /* 11,64:1 sobre o fundo (AAA); 10,41:1 sobre a superfície (AAA) */
-  --cor-sucesso: #6FD79E; /* 10,61:1 sobre o fundo (AAA); 9,49:1 sobre a superfície (AAA) */
+  --cor-erro: #FF9C94; /* 9,12:1 sobre o fundo (AAA); 8,05:1 sobre a superfície (AAA) */
+  --cor-aviso: #FFC074; /* 11,41:1 sobre o fundo (AAA); 10,06:1 sobre a superfície (AAA) */
+  --cor-sucesso: #6FD79E; /* 10,40:1 sobre o fundo (AAA); 9,17:1 sobre a superfície (AAA) */
+  --cor-realce: #213026;
+  --cor-mata: #0A2417;
+  --cor-sobre-mata: #EAF3E6; /* 14,44:1 sobre --cor-mata (AAA) */
+  --cor-destaque: #F2C14E;
+  --cor-sobre-destaque: #2A1D00; /* 9,82:1 sobre --cor-destaque (AAA) */
+  --sombra: 0 1px 2px rgb(0 0 0 / 0.4), 0 6px 18px rgb(0 0 0 / 0.3);
+  --sombra-alta: 0 14px 34px rgb(0 0 0 / 0.5);
 }
 
 }

@@ -11,16 +11,24 @@
   h3 {
     font-family: var(--fonte-titulo);
     line-height: 1.2;
+    text-wrap: balance;
   }
 
   h1 {
     font-size: var(--tamanho-h1);
+    font-weight: 900;
+    letter-spacing: -0.02em;
     margin-bottom: var(--espaco-3);
   }
 
   h2 {
     font-size: var(--tamanho-h2);
     margin-top: var(--espaco-4);
+    margin-bottom: var(--espaco-3);
+  }
+
+  h3 {
+    font-size: var(--tamanho-h3);
     margin-bottom: var(--espaco-2);
   }
 
@@ -31,6 +39,7 @@
 
   a {
     color: var(--cor-marca);
+    text-underline-offset: 0.2em;
   }
 
   a:hover {
@@ -49,11 +58,13 @@
 
   /* Botões */
   button {
-    padding: 0.5em 1em;
-    border: none;
+    min-height: 2.75rem;
+    padding: 0.5em 1.25em;
+    border: 1px solid transparent;
     border-radius: var(--raio);
     background: var(--cor-marca);
     color: var(--cor-sobre-marca);
+    font-weight: 700;
     cursor: pointer;
   }
 
@@ -62,7 +73,7 @@
   }
 
   button:disabled {
-    opacity: 0.6;
+    opacity: 0.55;
     cursor: not-allowed;
   }
 
@@ -72,27 +83,42 @@
   input[type="tel"],
   input[type="number"],
   select {
-    padding: 0.5em;
+    width: 100%;
+    min-height: 2.75rem;
+    padding: 0.5em 0.75em;
     border: 1px solid var(--cor-texto-suave);
     border-radius: var(--raio);
     background: var(--cor-superficie);
     color: var(--cor-texto);
   }
 
+  input[type="radio"],
+  input[type="checkbox"] {
+    flex: none;
+    width: 1.15rem;
+    height: 1.15rem;
+    accent-color: var(--cor-marca);
+  }
+
   input:user-invalid {
-    border-color: var(--cor-erro);
+    border: 2px solid var(--cor-erro);
   }
 
   fieldset {
+    min-width: 0;
     margin-bottom: var(--espaco-3);
     padding: var(--espaco-3);
+    background: var(--cor-superficie);
     border: 1px solid var(--cor-borda);
     border-radius: var(--raio);
   }
 
   legend {
     padding: 0 var(--espaco-2);
-    font-weight: bold;
+    background: var(--cor-superficie);
+    border-radius: var(--raio);
+    font-family: var(--fonte-titulo);
+    font-weight: 700;
     color: var(--cor-marca);
   }
 }

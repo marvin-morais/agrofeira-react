@@ -26,29 +26,39 @@ export default function Produtor() {
   const pagamentos = produtor.formasPagamento ?? [];
 
   return (
-    <article>
-      <h1>{produtor.nome}</h1>
-      {produtor.comunidade && <p>Comunidade: {produtor.comunidade}</p>}
-      {produtor.responsavel && <p>Responsável: {produtor.responsavel}</p>}
-      {produtor.cooperativa && <p>Cooperativa: {produtor.cooperativa}</p>}
-      {produtor.propriedade && produtor.propriedade.manejo && (
-        <p>Manejo: {produtor.propriedade.manejo}</p>
-      )}
-      <p>Pedido mínimo: {reais(produtor.pedidoMinimoCentavos)}</p>
-      {pagamentos.length > 0 && <p>Formas de pagamento: {pagamentos.join(", ")}</p>}
+    <article className="produtor">
+      <header className="produtor-topo">
+        <h1>{produtor.nome}</h1>
+        {produtor.comunidade && <p>Comunidade: {produtor.comunidade}</p>}
+      </header>
 
-      <h2>Onde retirar</h2>
-      <ul>
-        {pontos.map((p) => (
-          <li key={p.id}>
-            {p.nome}
-            {p.quando ? " — " + p.quando : ""}
-          </li>
-        ))}
-      </ul>
+      <div className="produtor-blocos">
+        <section className="bloco">
+          <h2>Sobre</h2>
+          {produtor.responsavel && <p>Responsável: {produtor.responsavel}</p>}
+          {produtor.cooperativa && <p>Cooperativa: {produtor.cooperativa}</p>}
+          {produtor.propriedade && produtor.propriedade.manejo && (
+            <p>Manejo: {produtor.propriedade.manejo}</p>
+          )}
+          <p>Pedido mínimo: {reais(produtor.pedidoMinimoCentavos)}</p>
+          {pagamentos.length > 0 && <p>Formas de pagamento: {pagamentos.join(", ")}</p>}
+        </section>
+
+        <section className="bloco">
+          <h2>Onde retirar</h2>
+          <ul className="sem-lista">
+            {pontos.map((p) => (
+              <li key={p.id}>
+                {p.nome}
+                {p.quando ? " — " + p.quando : ""}
+              </li>
+            ))}
+          </ul>
+        </section>
+      </div>
 
       <h2>Produtos</h2>
-      <ul>
+      <ul className="produtor-produtos sem-lista">
         {produtos.map((p) => (
           <li key={p.id}>
             <Link to={"/produto/" + p.id}>

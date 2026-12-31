@@ -14,6 +14,9 @@ export default function Layout() {
       </a>
       <header className="cabecalho">
         <Link className="marca" to="/">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M20 4C10 4 4 9 4 16c0 1.5.3 2.8.8 4C7 13.5 11 10.5 16 9c-4.5 2.500-7.500 6-9 11.500 1 .3 2 .5 3 .5 7 0 10-7 10-17Z" />
+          </svg>
           AgroFeira
         </Link>
         <nav aria-label="Principal">

@@ -12,7 +12,7 @@ export default function Pedido() {
   }
 
   return (
-    <article>
+    <article className="comprovante">
       <h1>Pedido nº {pedido.numero}</h1>
       <p>Feito em {new Date(pedido.numero).toLocaleString("pt-BR")}</p>
       <p>

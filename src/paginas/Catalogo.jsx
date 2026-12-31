@@ -78,7 +78,7 @@ export default function Catalogo() {
   }
 
   return (
-    <section>
+    <section className="pagina-catalogo">
       <h1>Catálogo</h1>
       <form className="filtros" role="search" onSubmit={(e) => e.preventDefault()}>
         <div className="campo">

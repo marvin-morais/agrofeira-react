@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import { URL_TEMPO } from "../api.js";
+import { API, URL_TEMPO } from "../api.js";
 import { useApi } from "../hooks/useApi.js";
 import { Carregando, ErroBusca } from "../componentes/EstadoBusca.jsx";
 
@@ -32,28 +32,60 @@ function Previsao() {
   const chuva = dados.daily.precipitation_probability_max[i];
 
   return (
-    <p className="previsao">
-      Sábado, {dia}: máxima de <strong>{maxima} °C</strong> e chance de chuva de{" "}
-      <strong>{chuva}%</strong>.
-    </p>
+    <div className="previsao">
+      <p className="previsao-dia">Sábado, {dia}</p>
+      <dl>
+        <div>
+          <dt>Temperatura máxima</dt>
+          <dd>{maxima} °C</dd>
+        </div>
+        <div>
+          <dt>Chance de chuva</dt>
+          <dd>{chuva}%</dd>
+        </div>
+      </dl>
+    </div>
   );
 }
 
 export default function Inicio() {
   return (
-    <section>
-      <h1>AgroFeira de Paragominas</h1>
-      <p>
-        A feira reúne produtores da região de Paragominas, no Pará: açaí, farinha, banana, pimenta,
-        cacau e mais. Escolha os produtos, monte o seu pedido e retire na feira ou receba em casa.
-      </p>
-      <p>
-        <Link className="botao-link" to="/catalogo">
-          Ver o catálogo
-        </Link>
-      </p>
-      <h2>O tempo no próximo sábado de feira</h2>
-      <Previsao />
+    <section className="inicio">
+      <div className="destaque">
+        <div className="destaque-texto">
+          <h1>AgroFeira de Paragominas</h1>
+          <p>
+            A feira reúne produtores da região de Paragominas, no Pará: açaí, farinha, banana,
+            pimenta, cacau e mais. Escolha os produtos, monte o seu pedido e retire na feira ou
+            receba em casa.
+          </p>
+          <Link className="botao-link botao-destaque" to="/catalogo">
+            Ver o catálogo
+          </Link>
+        </div>
+        <img src={API + "/img/pupunha.jpg"} alt="Cacho de pupunha com frutos alaranjados" />
+      </div>
+
+      <h2>Como comprar</h2>
+      <ol className="passos sem-lista">
+        <li>
+          <h3>Escolha na feira</h3>
+          <p>Veja o que está na safra e de qual produtor vem cada item.</p>
+        </li>
+        <li>
+          <h3>Monte o pedido</h3>
+          <p>Junte os produtos no carrinho e confira o pedido mínimo de cada produtor.</p>
+        </li>
+        <li>
+          <h3>Retire ou receba</h3>
+          <p>Busque num ponto de retirada ou peça a entrega em Paragominas.</p>
+        </li>
+      </ol>
+
+      <div className="sabado">
+        <h2>O tempo no próximo sábado de feira</h2>
+        <Previsao />
+      </div>
     </section>
   );
 }

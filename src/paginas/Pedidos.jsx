@@ -7,7 +7,7 @@ export default function Pedidos() {
   const lista = [...lerPedidos()].sort((a, b) => b.numero - a.numero);
 
   return (
-    <section>
+    <section className="pagina-pedidos">
       <h1>Meus pedidos</h1>
       {lista.length === 0 && (
         <p className="estado">
